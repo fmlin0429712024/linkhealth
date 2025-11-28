@@ -51,7 +51,7 @@ export default function VitalSignLog({ vitals }: VitalSignLogProps) {
                                     </p>
                                 </div>
                                 {vital.notes && (
-                                    <div className="mt-2 flex items-center text-sm text-gray-500 sm:mt-0 italic">
+                                    <div className="mt-1 sm:mt-0 flex items-center text-sm text-gray-500 italic">
                                         "{vital.notes}"
                                     </div>
                                 )}

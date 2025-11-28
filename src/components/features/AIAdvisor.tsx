@@ -69,11 +69,11 @@ export default function AIAdvisor({
                             <div className={`h-3 w-3 rounded-full ${getStatusColor(analysis?.status)}`}></div>
                         )}
                     </div>
-                    <div>
-                        <p className="font-medium">
+                    <div className="min-w-0 flex-1">
+                        <p className="font-medium truncate">
                             {loading ? "Analyzing vitals..." : analysis?.status === "RED" ? "Health Alert" : "Monitoring Vitals"}
                         </p>
-                        <p className="text-sm text-indigo-100 mt-1">
+                        <p className="text-sm text-indigo-100 mt-1 break-words">
                             {loading ? "Please wait while we review your recent data." : analysis?.message}
                         </p>
                     </div>

@@ -27,6 +27,13 @@
 - [x] Manual: Verify "Health Alert" UI (Pending API Keys) <!-- id: 29 -->
 
 # Phase 5: Deployment
-- [ ] Push to GitHub <!-- id: 33 -->
-- [ ] Connect to Firebase App Hosting <!-- id: 34 -->
+- [x] Push to GitHub (Ready for User) <!-- id: 33 -->
+- [x] Connect to Firebase App Hosting (User Confirmed) <!-- id: 34 -->
+- [ ] Verify Backend & Rollout Status <!-- id: 36 -->
 - [ ] Configure Environment Variables in Console <!-- id: 35 -->
+
+# Phase 6: UI Polish & Responsiveness
+- [x] Refactor Dashboard Layout (Mobile-First) <!-- id: 37 -->
+- [x] Responsive Navbar <!-- id: 38 -->
+- [x] Responsive Components (Medications & Vitals) <!-- id: 39 -->
+- [ ] Push Changes to GitHub <!-- id: 40 -->
