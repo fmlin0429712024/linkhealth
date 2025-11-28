@@ -1,0 +1,35 @@
+type User @table {
+  uid: String! @col(name: "uid")
+  displayName: String!
+  email: String!
+  condition: String!
+  createdAt: Timestamp! @default(expr: "request.time")
+}
+
+type Medication @table {
+  id: UUID! @default(expr: "uuidV4()")
+  user: User!
+  name: String!
+  dosage: String!
+  frequency: String!
+  purpose: String!
+  isActive: Boolean!
+}
+
+enum VitalSignType {
+  WEIGHT
+  SYSTOLIC_BP
+  DIASTOLIC_BP
+  HEART_RATE
+  OXYGEN_SATURATION
+}
+
+type VitalSign @table {
+  id: UUID! @default(expr: "uuidV4()")
+  user: User!
+  type: VitalSignType!
+  value: Float!
+  unit: String!
+  timestamp: Timestamp! @default(expr: "request.time")
+  notes: String
+}

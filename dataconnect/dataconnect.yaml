@@ -1,0 +1,12 @@
+specVersion: "v1alpha"
+serviceId: "linkhealth-service"
+location: "us-central1"
+schema:
+  source: "./schema.gql"
+  datasource:
+    postgresql:
+      database: "linkhealth"
+      cloudSql:
+        instanceId: "linkhealth-sql"
+connector:
+  source: "./connector.yaml"
